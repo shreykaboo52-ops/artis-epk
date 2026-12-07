@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KABU — Electronic Press Kit</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="description" content="KABU — Boston-based DJ and producer. House, bass, dubstep and drum & bass. Booking, music, live footage, press photos and technical rider.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a booking agent's one-sheet with the swagger of a club flyer — confident, factual, no hype.
+   IDEA: the night itself — a lit booth in a dark room; sections read like a lineup poster and a promoter's advance sheet.
+   PICTURE: KABU's own photography, full-bleed and ungraded beyond a dark scrim; one faint red/blue split on the wordmark (the club lights).
+   COLOUR+TYPE: club-black ground, bone-white ink, booth-light blue support, saffron-vermilion accent. Archivo Expanded display + Instrument Sans.
+   LAYOUT: full-bleed hero, fact strip, then 1240px content bands; everything stacks to one column under 600px. */
+:root{color-scheme:dark;--bg:#07080b;--bg2:#0e1016;--line:#20232d;--ink:#f1ede6;--mut:#a29f99;--blue:#3d6bff;--acc:#ff5a24}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Archivo,Impact,sans-serif;font-stretch:125%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,50px)}h3{font-size:20px;font-stretch:112%}
+a{color:inherit}p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}.band{padding:clamp(56px,7vw,110px) max(5vw,18px);border-top:1px solid var(--line)}
+.lede{color:var(--mut);max-width:62ch;margin-top:14px}.mut{color:var(--mut)}.sm{font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 15px/1 "Instrument Sans",sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:none;cursor:pointer}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#120601}.btn:hover{filter:brightness(1.12)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:0 max(5vw,18px);height:60px;background:rgba(7,8,11,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .logo{font:900 22px/1 Archivo,sans-serif;font-stretch:125%;text-decoration:none;letter-spacing:.02em}
+nav .links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;flex:1;justify-content:center}
+nav .links a{flex:none;text-decoration:none;font-size:14.5px;color:var(--mut);padding:8px 0}nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:38px;padding:0 16px;font-size:14px}
+@media(max-width:760px){nav .links{justify-content:flex-start}nav .btn{display:none}}
+</style>
+<nav aria-label="Sections">
+  <a class="logo" href="#top">KABU</a>
+  <div class="links">
+    <a href="#sound">Sound</a><a href="#listen">Listen</a><a href="#live">Live</a><a href="#shows">Shows</a><a href="#bio">Bio</a><a href="#press">Press</a><a href="#photos">Photos</a><a href="#rider">Rider</a><a href="#book">Booking</a>
+  </div>
+  <a class="btn p" href="#book">Book KABU</a>
+</nav>
+
+<style>
+.hero{position:relative;min-height:min(92vh,860px);display:grid;align-items:end;padding:0 max(5vw,18px) clamp(36px,6vw,72px);isolation:isolate;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;z-index:-2;animation:drift 24s ease-out both}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,8,11,.25) 0%,rgba(7,8,11,.15) 35%,rgba(7,8,11,.92) 82%,var(--bg) 100%)}
+.hero .wrap{width:100%}
+.mark{font:900 clamp(96px,22vw,300px)/.82 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.01em;margin:0 0 18px -.04em;text-shadow:-3px 0 rgba(255,60,40,.55),3px 0 rgba(61,107,255,.55)}
+.pos{font-size:clamp(19px,2.2vw,26px);line-height:1.35;max-width:30ch;margin:0 0 18px;font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tags span{border:1px solid rgba(241,237,230,.35);border-radius:999px;padding:5px 13px;font-size:14px;background:rgba(7,8,11,.4)}
+.tags .loc{border-color:var(--acc);color:#ffd3c2}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+<header class="hero" id="top">
+  <img src="img/stage-bw.jpg" alt="KABU on stage, headphones on, facing a packed room between two palm-tree props">
+  <div class="wrap">
+    <h1 class="mark">KABU</h1>
+    <p class="pos">DJ and producer. House, bass, dubstep and drum &amp; bass for clubs and festivals.</p>
+    <div class="tags"><span class="loc">Boston, MA</span><span>House</span><span>Bass</span><span>Dubstep</span><span>Drum &amp; Bass</span></div>
+    <div class="cta"><a class="btn p" href="#book">Booking enquiries</a><a class="btn" href="#listen">Listen</a><a class="btn" href="#live">Watch live</a></div>
+  </div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.facts div{padding:26px max(2vw,16px);border-left:1px solid var(--line)}.facts div:first-child{border-left:0}
+.facts b{display:block;font:800 clamp(24px,2.8vw,36px)/1.05 Archivo,sans-serif;font-stretch:118%;margin-bottom:8px}
+.facts span{font-size:14px;color:var(--mut);display:block;line-height:1.45}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="facts" aria-label="Key facts">
+  <div><b>Berklee ’23</b><span>B.M. Electronic Production &amp; Design, Magna Cum Laude</span></div>
+  <div><b>340K+</b><span>Spotify streams on his four most-played originals</span></div>
+  <div><b>70+</b><span>live dates in 2023</span></div>
+  <div><b>Agganis Arena</b><span>Track producer, opening and grand finale, Berklee Commencement Concert 2023</span></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.sets{display:grid;gap:14px}
+.set{border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;background:var(--bg2)}
+.set h3{margin-bottom:6px}
+.set.sig{border-color:var(--acc);background:linear-gradient(135deg,rgba(255,90,36,.12),transparent 60%),var(--bg2)}
+.set .k{font-size:13px;color:var(--acc);font-weight:600;margin-bottom:4px;display:block}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sound">
+  <div class="wrap two">
+    <div>
+      <h2>The sound</h2>
+      <p class="lede">House, bass, dubstep and drum &amp; bass, at the heavier end of the club spectrum. Berklee-trained producer, playing out across Boston and New England.</p>
+    </div>
+    <div class="sets">
+      <div class="set sig"><span class="k">Plays</span><h3>House · Bass · Dubstep · Drum &amp; Bass</h3><p class="mut" style="margin:0">Club and festival sets.</p></div>
+      <div class="set"><span class="k">Based</span><h3>Boston, MA</h3><p class="mut" style="margin:0">Available for US and international dates.</p></div>
+      <div class="set"><span class="k">Releases</span><h3>Singles 2024–2025</h3><p class="mut" style="margin:0">New music in 2027.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+.trk{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);text-decoration:none;transition:border-color .2s}
+.trk:hover{border-color:var(--blue)}
+.trk .n{width:64px;height:64px;border-radius:10px;display:grid;place-items:center;font:900 26px Archivo,sans-serif;font-stretch:125%;background:linear-gradient(140deg,var(--c1),var(--c2))}
+.trk h3{font-size:19px;margin-bottom:3px}.trk .by{font-size:14px;color:var(--mut);display:block}
+.trk .why{font-size:14px;margin-top:6px;display:block}
+.trk .st{text-align:right;font:700 16px/1.2 Archivo,sans-serif;font-stretch:110%;white-space:nowrap}.trk .st small{display:block;font:500 12.5px "Instrument Sans",sans-serif;color:var(--mut)}
+.embed{grid-column:1/-1;width:100%;height:80px;border:0;border-radius:12px;margin-top:4px}
+.next{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;padding:20px 22px;border:1px dashed var(--line);border-radius:14px}
+@media(max-width:860px){.tracks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.trk{grid-template-columns:52px minmax(0,1fr)}.trk .n{width:52px;height:52px;font-size:21px}.trk .st{grid-column:2;text-align:left}.trk .st small{display:inline;margin-left:6px}}
+</style>
+<section class="band" id="listen">
+  <div class="wrap">
+    <h2>Listen</h2>
+    <p class="lede">Selected originals and collaborations, 2024–2025.</p>
+    <div class="tracks" id="tracks"></div>
+    <div class="next">
+      <div><b>New music in 2027.</b><br><span class="mut sm">Spotify play counts as of December 2026.</span></div>
+      <a class="btn" href="https://open.spotify.com/artist/5PhcQriyzq4mSbzA1nPhFA" target="_blank" rel="noopener">All releases on Spotify ↗</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.reel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:34px}
+.vid{position:relative;display:block;border-radius:16px;overflow:hidden;aspect-ratio:3/2;text-decoration:none;background:#000}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.78;transition:opacity .3s,transform .6s}.vid:hover img{opacity:.92;transform:scale(1.02)}
+.vid .play{position:absolute;left:24px;bottom:22px;right:24px;display:flex;align-items:center;gap:16px}
+.vid .play i{flex:none;width:64px;height:64px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.vid .play i::before{content:"";border-left:18px solid #120601;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vid .play b{font:800 22px/1.15 Archivo,sans-serif;font-stretch:112%;display:block}.vid .play span{font-size:14px;color:#ddd}
+.reelnote{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--bg2);display:flex;flex-direction:column;gap:10px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:18px;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(78vw,520px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block}
+.gal figcaption{font-size:13.5px;color:var(--mut);margin-top:8px}
+.galnav{display:flex;gap:10px;justify-content:flex-end;margin-top:30px}
+.galnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:18px;cursor:pointer}
+@media(max-width:860px){.reel{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="live">
+  <div class="wrap">
+    <h2>Live</h2>
+    <p class="lede">Recent shows in Boston.</p>
+    <div class="reel">
+      <a class="vid" href="https://www.instagram.com/p/DfYvmEejRzi/" target="_blank" rel="noopener">
+        <img src="img/crowd-blue.jpg" alt="KABU with both arms up at a Pioneer booth, crowd cheering under blue lights">
+        <div class="play"><i aria-hidden="true"></i><div><b>Booth footage</b><span>November 2026 · Instagram ↗</span></div></div>
+      </a>
+      <div class="reelnote">
+        <h3>Video</h3>
+        <p class="mut sm" style="margin:0">Live reel coming soon. Full recorded sets available on request.</p>
+        <a class="btn" style="margin-top:auto;align-self:flex-start" href="https://www.instagram.com/_itskabu/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+    <div class="galnav"><button type="button" data-d="-1" aria-label="Previous photo">←</button><button type="button" data-d="1" aria-label="Next photo">→</button></div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Live photo gallery"></div>
+  </div>
+</section>
+
+<style>
+.shows{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:34px}
+.city{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px}
+.city h3{font-size:15px;font-stretch:100%;font-family:"Instrument Sans",sans-serif;font-weight:600;color:var(--mut);padding-top:6px}
+.city p{margin:0;font:800 clamp(22px,2.6vw,32px)/1.18 Archivo,sans-serif;font-stretch:118%}
+.city p span{color:var(--acc);font-weight:400;padding:0 .18em}
+.aside{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--bg2)}
+.aside h3{margin-bottom:12px}.aside ul{margin:0;padding-left:18px;color:var(--mut)}.aside li{margin:4px 0}
+.nextshow{margin-top:18px;padding:16px 18px;border-radius:12px;background:rgba(61,107,255,.12);border:1px solid rgba(61,107,255,.45)}
+@media(max-width:860px){.shows{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.city{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band" id="shows">
+  <div class="wrap">
+    <h2>Selected performances</h2>
+    <div class="shows">
+      <div>
+        <div class="city"><h3>Boston, MA</h3><p>Royale <span>/</span> Bijou <span>/</span> Crown <span>/</span> ICON <span>/</span> ZuZu</p></div>
+        <div class="city"><h3>Cambridge, MA</h3><p>Descent</p></div>
+        <div class="city"><h3>Providence, RI</h3><p>Medici</p></div>
+        <div class="city"><h3>Lowell, MA</h3><p>Taffeta Music Hall</p></div>
+        <div class="city"><h3>Arena stage</h3><p>Berklee Commencement Concert 2023, Agganis Arena</p></div>
+      </div>
+      <div class="aside">
+        <h3>Promoters</h3>
+        <ul><li>Garden Prty</li><li>Club CVNT</li></ul>
+        <div class="nextshow"><b>Next date</b><br><span class="sm">Dani’s Queer Bar · Friday 11 December 2026</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.biog{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.biog>img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 18px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);font:600 14.5px "Instrument Sans",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.biotext{font-size:17px;max-width:66ch;min-height:180px}
+.biotext p{margin-bottom:1em}
+.copyrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:8px}
+@media(max-width:860px){.biog{grid-template-columns:minmax(0,1fr)}.biog>img{aspect-ratio:1;max-height:520px}}
+</style>
+<section class="band" id="bio">
+  <div class="wrap biog">
+    <img src="img/portrait.jpg" alt="Portrait of KABU in a dark green jacket against a dark background" loading="lazy">
+    <div>
+      <h2>Biography</h2>
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="false" data-b="short">Short</button>
+        <button role="tab" aria-selected="true" data-b="med">Medium</button>
+        <button role="tab" aria-selected="false" data-b="long">Long</button>
+      </div>
+      <div class="biotext" id="biotext" aria-live="polite"></div>
+      <div class="copyrow"><button class="btn" type="button" id="copybio">Copy this bio</button><span class="mut sm" id="copymsg"></span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.press{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:34px}
+.cred{list-style:none;margin:0;padding:0}
+.cred li{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px}
+.cred .y{font:700 15px Archivo,sans-serif;font-stretch:110%;color:var(--acc)}
+.cred b{display:block}.cred span{color:var(--mut);font-size:14.5px}
+.art{display:block;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:var(--bg2);margin-bottom:14px;transition:border-color .2s}
+.art:hover{border-color:var(--blue)}
+.art .src{font-size:13.5px;color:var(--acc);font-weight:600}.art h3{font-size:22px;margin:6px 0 0}
+@media(max-width:860px){.press{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="press">
+  <div class="wrap">
+    <h2>Credentials &amp; press</h2>
+    <div class="press">
+      <ul class="cred">
+        <li><span class="y">2023</span><div><b>Berklee Commencement Concert, Agganis Arena</b><span>Track producer on the opening and the grand finale of the concert honoring Usher, Roberta Flack and Sona Jobarteh. <a href="https://www.berklee.edu/events/berklee-college-of-music-commencement-concert-2023" target="_blank" rel="noopener">Program ↗</a></span></div></li>
+        <li><span class="y">2023</span><div><b>B.M. Electronic Production &amp; Design, Magna Cum Laude</b><span>Berklee College of Music</span></div></li>
+      </ul>
+      <div>
+        <a class="art" href="https://thesource.com/2025/02/26/the-ascendance-of-south-asian-electronic-music-insights-from-dj-kabu/" target="_blank" rel="noopener"><span class="src">Interview · February 2025</span><h3>The Source ↗</h3></a>
+        <a class="art" href="https://neonmusic.co.uk/honouring-his-heritage-how-musician-kabu-pays-homage-to-his-upbringing-through-music" target="_blank" rel="noopener"><span class="src">Feature · March 2025</span><h3>Neon Music ↗</h3></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.ph{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2);display:flex;flex-direction:column}
+.ph img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.ph .meta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.ph b{font-size:15px}.ph span{font-size:13.5px;color:var(--mut)}
+.ph a,.ph button.dl{margin-top:10px;align-self:flex-start;font:600 14px "Instrument Sans",sans-serif;color:var(--acc);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:none}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="photos">
+  <div class="wrap">
+    <h2>Press photos</h2>
+    <p class="lede">Cleared for promotional use with credit. Please don’t crop out the artist or add filters.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<style>
+.rider{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.rbox{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg2)}
+.rbox h3{font-size:17px;margin-bottom:12px}
+.rbox ul{margin:0;padding-left:18px}.rbox li{margin:7px 0}.rbox li small{display:block;color:var(--mut);font-size:13.5px}
+.rbox.main{border-color:var(--blue)}
+@media(max-width:900px){.rider{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rider">
+  <div class="wrap">
+    <h2>Technical rider</h2>
+    <p class="lede">A standard club setup. If any item isn’t available, tell us before the show and we’ll agree an alternative.</p>
+    <div class="rider">
+      <div class="rbox main"><h3>Venue provides — DJ booth</h3><ul>
+        <li>2 × Pioneer DJ CDJ-3000<small>Linked via Pro DJ Link, current firmware</small></li>
+        <li>1 × Pioneer DJ DJM-A9 mixer<small>Alternative by agreement: DJM-V10 or DJM-900NXS2</small></li>
+        <li>Network hub/switch and all cabling for the above</li>
+      </ul></div>
+      <div class="rbox"><h3>Venue provides — sound &amp; booth</h3><ul>
+        <li>2 × full-range booth monitors<small>Level controlled from the DJ mixer</small></li>
+        <li>Stable table at waist height, free of vibration</li>
+        <li>Booth light and two free power outlets</li>
+        <li>Engineer or contact on site for line check</li>
+      </ul></div>
+      <div class="rbox"><h3>KABU brings</h3><ul>
+        <li>Rekordbox-prepared USB drives</li>
+        <li>Own headphones</li>
+        <li>Set length, set time and line check agreed in advance</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.book{position:relative;isolation:isolate;overflow:hidden;padding:clamp(70px,9vw,140px) max(5vw,18px)}
+.book>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.35}
+.book::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--bg) 20%,rgba(7,8,11,.55))}
+.book h2{font-size:clamp(40px,7vw,88px)}
+.mail{display:inline-block;margin:22px 0 10px;font:700 clamp(19px,3vw,34px)/1.2 Archivo,sans-serif;font-stretch:110%;color:var(--acc);word-break:break-all;text-decoration:none;border-bottom:2px solid var(--acc)}
+.links2{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.checklist{margin-top:26px;color:var(--mut);max-width:60ch;font-size:15px}
+footer{padding:26px max(5vw,18px);border-top:1px solid var(--line);color:var(--mut);font-size:13.5px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="book band" id="book">
+  <img src="img/co2-crowd.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>Book KABU</h2>
+    <p class="lede" style="color:var(--ink)">Clubs and festivals, US and international.</p>
+    <a class="mail" id="mail" href="mailto:bandishproductions@vcn.com?subject=Booking%20enquiry%20%E2%80%94%20KABU">bandishproductions@vcn.com</a>
+    <div class="copyrow"><button class="btn" type="button" id="copymail">Copy email</button><span class="mut sm" id="mailmsg">Bookings handled by Bandish Productions LLC</span></div>
+    <p class="checklist">To get the fastest reply, include: date, venue and city, expected capacity, set time and length, lineup and budget.</p>
+    <div class="links2">
+      <a class="btn" href="https://www.instagram.com/_itskabu/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="btn" href="https://open.spotify.com/artist/5PhcQriyzq4mSbzA1nPhFA" target="_blank" rel="noopener">Spotify ↗</a>
+      <a class="btn" href="https://www.musicbykabu.com/" target="_blank" rel="noopener">musicbykabu.com ↗</a>
+    </div>
+  </div>
+</section>
+<footer><span>KABU · Electronic Press Kit · Updated December 2026</span><span>Photo credits: live blue booth image by jphotohaus; other credits on request.</span></footer>
+
+<script>
+{
+const EMBED = false; // set true when self-hosting (e.g. musicbykabu.com) to show Spotify players
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const TRACKS=[
+ {t:'Tethered Pain',by:'KABU, Astra, Priya Mani',y:2024,s:'193,750',id:'5CFDnCBIrTDtEdBpA6KoHC',c:['#ff5a24','#5a1407']},
+ {t:'Redemption',by:'KABU, Nishant Shekar',y:2025,s:'70,029',id:'0l0imIVihSrQ2wA6D1XwSC',c:['#8a4dff','#1c0b3a']},
+ {t:'Fake It',by:'KABU',y:2025,s:'45,392',id:'24wCuIL8exr9mYhCioRf5B',c:['#e2a530','#5b2a06']},
+ {t:'Cold Air',by:'KABU, Sanvi Belwal',y:2025,s:'38,643',id:'6kb3sj0nuJDqTysC2tGb5Q',c:['#3d6bff','#0a1747']}
+];
+document.getElementById('tracks').innerHTML=TRACKS.map((k,i)=>`
+ <a class="trk" href="https://open.spotify.com/track/${k.id}" target="_blank" rel="noopener" style="--c1:${k.c[0]};--c2:${k.c[1]}">
+  <span class="n">${i+1}</span>
+  <span><h3>${esc(k.t)}</h3><span class="by">${esc(k.by)} · ${k.y}</span></span>
+  <span class="st">${k.s}<small>Spotify plays ↗</small></span>
+ </a>${EMBED?`<iframe class="embed" title="${esc(k.t)} on Spotify" src="https://open.spotify.com/embed/track/${k.id}?theme=0" loading="lazy" allow="encrypted-media"></iframe>`:''}`).join('');
+
+const LIVE=[
+ ['co2-crowd','','KABU at the decks, CO₂ jets over a full club floor'],
+ ['hands-up','','KABU with arms raised among the crowd at the booth'],
+ ['lasers','Garden Prty','Lasers over the crowd as KABU plays'],
+ ['booth-crew','','KABU at a Pioneer CDJ setup with dancers around the booth'],
+ ['booth-blue','Photo: jphotohaus','Blue-lit close shot of KABU in the booth'],
+ ['booth-sunrave','Midnight Sun Rave','KABU playing in front of a Midnight Sun Rave backdrop']
+];
+const gal=document.getElementById('gal');
+gal.innerHTML=LIVE.map(([f,cap,alt])=>`<figure><img src="img/${f}.jpg" alt="${esc(alt)}">${cap?`<figcaption>${esc(cap)}</figcaption>`:""}</figure>`).join('');
+const step=d=>{const w=gal.querySelector('figure').offsetWidth+14;gal.scrollBy({left:d*w,behavior:'smooth'})};
+document.querySelectorAll('.galnav button').forEach(b=>b.addEventListener('click',()=>step(+b.dataset.d)));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const BIO={
+short:`<p>KABU is a Boston-based DJ and producer playing house, bass, dubstep and drum &amp; bass. Berklee graduate in Electronic Production &amp; Design.</p>`,
+med:`<p>KABU is a DJ and producer based in Boston, playing house, bass, dubstep and drum &amp; bass. He graduated Magna Cum Laude from Berklee College of Music in Electronic Production &amp; Design, and was a track producer on both the opening and the grand finale of Berklee’s 2023 Commencement Concert at Agganis Arena.</p><p>His releases, including “Tethered Pain” and “Redemption”, have passed 340,000 streams on Spotify. He plays regularly across Boston, at venues including Royale, Bijou, ICON and Crown, and with promoters Garden Prty and Club CVNT.</p>`,
+long:`<p>KABU is a DJ and producer based in Boston, Massachusetts. His sets cover house, bass, dubstep and drum &amp; bass, and lean toward the heavier end of the club spectrum.</p><p>He studied at Berklee College of Music, graduating Magna Cum Laude in 2023 with a Bachelor of Music in Electronic Production &amp; Design. That year he was a track producer on both the opening and the grand finale of Berklee’s Commencement Concert at Agganis Arena, which honored Usher, Roberta Flack and Sona Jobarteh.</p><p>Between 2024 and 2025 he released a run of singles and collaborations, including “Tethered Pain” with Astra and Priya Mani, “Redemption” with Nishant Shekar, “Cold Air” with Sanvi Belwal and the solo single “Fake It”. Together they have passed 340,000 streams on Spotify.</p><p>KABU played more than 70 shows in 2023 and continues to perform across New England. He has played Royale, Bijou, ICON, ZuZu and Crown in Boston, Descent in Cambridge, Medici in Providence and Taffeta Music Hall in Lowell, and works with promoters including Garden Prty and Club CVNT.</p><p>New music arrives in 2027.</p>`
+};
+const bt=document.getElementById('biotext');let cur='med';
+const show=k=>{cur=k;bt.innerHTML=BIO[k];document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.b===k))};
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.b)));show('med');
+const copy=async(txt,el,ok)=>{try{await navigator.clipboard.writeText(txt);el.textContent=ok}catch(e){el.textContent='Select the text and copy it manually.'}};
+document.getElementById('copybio').addEventListener('click',()=>copy(bt.innerText.trim(),document.getElementById('copymsg'),'Bio copied.'));
+document.getElementById('copymail').addEventListener('click',()=>copy('bandishproductions@vcn.com',document.getElementById('mailmsg'),'Email copied.'));
+
+const PHOTOS=[
+ ['portrait','Primary portrait','Square · 1254 px','Credit TBC'],
+ ['crowd-blue','Live — arms up, full room','Landscape · 1500 px','Credit TBC'],
+ ['stage-bw','Stage, black & white','Landscape · 1206 px','Credit TBC'],
+ ['co2-crowd','Live — CO₂ and crowd','Landscape · 1500 px','Credit TBC'],
+ ['booth-blue','Booth close-up','Panoramic · 3462 px','Photo: jphotohaus'],
+ ['booth-sunrave','At the decks','Landscape · 1205 px','Credit TBC']
+];
+document.getElementById('pgrid').innerHTML=PHOTOS.map(([f,t,s,c])=>`<div class="ph"><img src="img/${f}.jpg" alt="${esc(t)}" loading="lazy"><div class="meta"><b>${esc(t)}</b><span>${esc(s)} · ${esc(c)}</span><a class="dl" data-f="KABU-${f}.jpg" href="press/KABU-${f}.jpg" target="_blank" rel="noopener">Download full size ↓</a></div></div>`).join('');
+
+// Download via the viewer's downloads capability when available; otherwise the link opens the full file.
+(async()=>{try{
+ const dl=window.claude&&await window.claude.use('downloads');if(!dl)return;
+ document.querySelectorAll('a.dl').forEach(a=>a.addEventListener('click',async e=>{
+  e.preventDefault();const f=a.dataset.f;try{const r=await fetch('press/'+f);const blob=await r.blob();await dl.save({filename:f,data:blob});}catch(err){location.href='press/'+f}}));
+}catch(e){}})();
+}
+</script>
+</body>
+</html>
