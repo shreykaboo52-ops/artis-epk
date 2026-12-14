@@ -123,8 +123,23 @@ nav .btn{min-height:38px;padding:0 16px;font-size:14px}
 <section class="band" id="listen">
   <div class="wrap">
     <h2>Listen</h2>
-    <p class="lede">Selected originals and collaborations, 2024–2025.</p>
-    <div class="tracks" id="tracks"></div>
+    <p class="lede">Live sets and selected releases.</p>
+    <style>
+.sub{font-size:15px;font-family:"Instrument Sans",sans-serif;font-stretch:100%;font-weight:600;color:var(--mut);margin:34px 0 14px}
+.sets2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lset{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;padding:20px;border:1px solid var(--acc);border-radius:14px;background:linear-gradient(135deg,rgba(255,90,36,.12),transparent 60%),var(--bg2);text-decoration:none;transition:filter .2s}
+.lset:hover{filter:brightness(1.12)}
+.lset i{width:64px;height:64px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.lset i::before{content:"";border-left:18px solid #120601;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.lset h3{font-size:19px;margin-bottom:3px;color:var(--ink)}.lset span{font-size:14px;color:var(--mut)}
+.scw{grid-column:1/-1;width:100%;height:166px;border:0;border-radius:12px}
+@media(max-width:860px){.sets2{grid-template-columns:minmax(0,1fr)}}
+</style>
+    <h3 class="sub">Live sets</h3>
+    <div class="sets2" id="livesets"></div>
+    <p class="mut sm" style="margin:12px 0 0">Dubstep, drum &amp; bass, bass house, house, Eurotrance, techno and hyperpop.</p>
+    <h3 class="sub">Releases</h3>
+    <div class="tracks" id="tracks" style="margin-top:0"></div>
     <div class="next">
       <div><b>New music in 2027.</b><br><span class="mut sm">Spotify play counts as of December 2026.</span></div>
       <a class="btn" href="https://open.spotify.com/artist/5PhcQriyzq4mSbzA1nPhFA" target="_blank" rel="noopener">All releases on Spotify ↗</a>
@@ -335,7 +350,7 @@ footer{padding:26px max(5vw,18px);border-top:1px solid var(--line);color:var(--m
 
 <script>
 {
-const EMBED = false; // set true when self-hosting (e.g. musicbykabu.com) to show Spotify players
+const EMBED = true; // set true when self-hosting (e.g. musicbykabu.com) to show Spotify players
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const TRACKS=[
@@ -350,6 +365,12 @@ document.getElementById('tracks').innerHTML=TRACKS.map((k,i)=>`
   <span><h3>${esc(k.t)}</h3><span class="by">${esc(k.by)} · ${k.y}</span></span>
   <span class="st">${k.s}<small>Spotify plays ↗</small></span>
  </a>${EMBED?`<iframe class="embed" title="${esc(k.t)} on Spotify" src="https://open.spotify.com/embed/track/${k.id}?theme=0" loading="lazy" allow="encrypted-media"></iframe>`:''}`).join('');
+
+const SETS=[
+ {t:'Live at Medici',w:'Providence, RI',u:'https://soundcloud.com/itskabu/kabu-live-set-medici'},
+ {t:'Live at Club CVNT',w:'Boston, MA',u:'https://soundcloud.com/itskabu/kabu-live-set-club-cvnt-boston'}
+];
+document.getElementById('livesets').innerHTML=SETS.map(s=>`<a class="lset" href="${s.u}" target="_blank" rel="noopener"><i aria-hidden="true"></i><span><h3>${esc(s.t)}</h3><span>${esc(s.w)} · Listen on SoundCloud ↗</span></span></a>${EMBED?`<iframe class="scw" title="${esc(s.t)} on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(s.u)}&color=%23ff5a24&auto_play=false&hide_related=true&show_comments=false&visual=false"></iframe>`:''}`).join('');
 
 const LIVE=[
  ['co2-crowd','','KABU at the decks, CO₂ jets over a full club floor'],
